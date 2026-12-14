@@ -1,4 +1,4 @@
-# 🚨 Lazy Alarm Pro - Desktop Edition
+# 🚨 Lazy Alarm - Desktop Edition
 
 > An anti-procrastination alarm application with adjustable difficulty levels to ensure you actually wake up and start your day!
 
@@ -205,7 +205,7 @@ Ensure the application has write permissions to its directory. Run as Administra
 
 ## Credits
 
-- **Developer:** [Your Name]
+- **Developer:** [Ahmed Samir Mohamed Ali Abouzeid & Hassan Samir Mohamed Ali Abouzeid]
 - **Inspiration:** School of Computer Science and AI - Neural Networks Program
 - **Platform:** Windows, C++
 
@@ -215,6 +215,6 @@ This project is provided "as is" for educational and personal use. The creators 
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by [Ahmed Samir Mohamed Ali Abouzeid & Hassan Samir Mohamed Ali Abouzeid]**
 
 If you find this project helpful, please give it a ⭐ Star to show your support!
